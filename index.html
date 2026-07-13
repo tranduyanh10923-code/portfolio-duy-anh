@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Trần Duy Anh</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background: #f4f4f4; text-align: center; }
+        .container { max-width: 600px; margin: 50px auto; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .avatar { width: 150px; height: 150px; border-radius: 50%; border: 3px solid #333; object-fit: cover; margin-bottom: 20px; }
+        
+        /* Cấu trúc mới sử dụng logo png */
+        .social-container { display: flex; justify-content: center; gap: 30px; margin: 25px 0; }
+        .social-item { display: flex; flex-direction: column; align-items: center; text-decoration: none; color: #555; }
+        .social-item img { width: 40px; height: 40px; margin-bottom: 5px; transition: 0.3s; }
+        .social-item span { font-size: 0.9em; font-weight: bold; }
+        
+        .social-item:hover img { transform: scale(1.1); }
+
+        input, textarea { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box; }
+        button { background: #007bff; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="avatar.jpg" alt="Trần Duy Anh" class="avatar">
+        <h1>Trần Duy Anh</h1>
+        <p>Email: tranduyanh10923@gmail.com</p>
+        <p>SĐT: 0348750184</p>
+        
+        <div class="social-container">
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/duy.anh.844377" target="_blank" class="social-item">
+                <img src="facebook.png" alt="Facebook">
+                <span>Duy Anh</span>
+            </a>
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/dy.anhwww/" target="_blank" class="social-item">
+                <img src="instagram.png" alt="Instagram">
+                <span>dy.anhwww</span>
+            </a>
+            <!-- Zalo -->
+            <a href="https://zalo.me/0348750184" target="_blank" class="social-item">
+                <img src="zalo.png" alt="Zalo">
+                <span>Duy Anh</span>
+            </a>
+        </div>
+        
+        <h2>Liên hệ với tôi</h2>
+        <form action="https://formspree.io/f/mdaqnjpz" method="POST">
+            <input type="text" name="name" placeholder="Tên của bạn" required>
+            <input type="email" name="email" placeholder="Email của bạn" required>
+            <textarea name="message" placeholder="Tin nhắn" rows="4" required></textarea>
+            <button type="submit">Gửi tin nhắn</button>
+        </form>
+    </div>
+</body>
+</html>
